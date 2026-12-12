@@ -2,9 +2,9 @@
 
 ## Người nộp
 
-- Họ tên và MSSV (hoặc tên nhóm):
-- Lớp (L3A / L3B):
-- Domain đã chọn:
+- Họ tên và MSSV (hoặc tên nhóm): Đặng Đức Minh, 2A202603886 
+- Lớp (L3A / L3B): L3B
+- Domain đã chọn: thủ tục cấp hộ chiếu phổ thông trong nước
 
 ## Video demo
 
@@ -17,6 +17,6 @@ Link video: <dán link Google Drive vào đây>
 
 | Công cụ | Dùng cho phần nào |
 | --- | --- |
-| | |
+| Claude Code (Anthropic) | Soạn knowledge base từ nguồn chính thức, bộ câu eval, persona; phân tích log và tính latency; soạn nháp tài liệu; sửa file cấu hình |
 
 Không dùng AI thì ghi "Không sử dụng".
